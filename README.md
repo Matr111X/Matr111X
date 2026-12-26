@@ -1,4 +1,4 @@
-![Matr1X AI — Local AI, voice, and macOS](./banner.png)
+![Matr1X AI — Local AI, voice, and macOS](https://raw.githubusercontent.com/Matr111X/Matr111X/main/banner.png)
 
 ### I build tools for the way I speak and work.
 
