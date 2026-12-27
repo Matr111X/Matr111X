@@ -16,9 +16,9 @@ Matr1X LiveCaption turns system audio into bilingual subtitles. Matr1X Voice Eng
 
 ## What I'm building
 
-**Matr1X LiveCaption** — *menu-bar live captions*  
+**[Matr1X LiveCaption](https://github.com/Matr111X/Matr1X-LiveCaption)** — *menu-bar live captions*  
 Real-time bilingual subtitles for whatever the Mac is playing: Whisper large-v3-turbo in 8-bit on Apple Silicon, with Apple offline translation or your own API key.  
-`macOS 26+` `Swift` `MLX` `v2.2.4`
+`macOS 26+` `Swift` `MLX` `v2.2.5`
 
 **Matr1X Voice Engine** — *dictation for Hermes Agent*  
 Local Mandarin and English speech recognition for Apple Silicon: mixed-language sentences, quiet endings and natural pauses, with Whisper Turbo and Silero VAD bundled for offline use.  
@@ -28,7 +28,7 @@ Local Mandarin and English speech recognition for Apple Silicon: mixed-language 
 A black-and-gold panel for model choice, balance, voice settings and vocabulary; the same interface on every Mac, while accounts and conversations stay on each machine.  
 `macOS` `JavaScript`
 
-*These repositories are private while they're being finished.*
+*LiveCaption is public; Voice Engine and Dashboard are private while they're being finished.*
 
 ---
 
@@ -53,6 +53,6 @@ A black-and-gold panel for model choice, balance, voice settings and vocabulary;
 
 ---
 
-*Latest — Matr1X LiveCaption 2.2.4: bilingual menu-bar captions, six translation providers, per-model keys.*
+*Latest — Matr1X LiveCaption 2.2.5: key connection test and masked, copyable keys; subtitle colour and font.*
 
 ![Profile views](https://komarev.com/ghpvc/?username=Matr111X&label=profile%20views&color=111112&style=flat-square&labelColor=2B2A27)
