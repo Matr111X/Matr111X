@@ -12,11 +12,11 @@ Two native Mac apps for speech: one types what you say, the other captions what 
 
 <table><tr>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/Matr111X/Matr1X-Voice-Lab"><img src="https://raw.githubusercontent.com/Matr111X/Matr111X/main/folio/Lab.png" alt="Voice Lab logo" width="64" height="64"><br>Voice Lab</a></strong> · 中英听写<br><code>v2.1.0</code></p>
+<p><strong><a href="https://github.com/Matr111X/Matr1X-Voice-Lab"><img src="https://raw.githubusercontent.com/Matr111X/Matr111X/main/folio/Lab.png" alt="Voice Lab logo" width="64"><br>Voice Lab</a></strong> · 中英听写<br><code>v2.1.0</code></p>
 <p>Mix Mandarin and English in one sentence. Keep both languages intact and add punctuation locally.</p>
 </td>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/Matr111X/Matr1X-LiveCaption"><img src="https://raw.githubusercontent.com/Matr111X/Matr111X/e9ef3be9d6fc98157a17f7ee880d757c467ce232/folio/LiveCaption.png" alt="LiveCaption logo" width="64" height="64"><br>LiveCaption</a></strong> · 实时字幕<br><code>v2.3.4</code></p>
+<p><strong><a href="https://github.com/Matr111X/Matr1X-LiveCaption"><img src="https://raw.githubusercontent.com/Matr111X/Matr111X/e9ef3be9d6fc98157a17f7ee880d757c467ce232/folio/LiveCaption.png" alt="LiveCaption logo" width="64"><br>LiveCaption</a></strong> · 实时字幕<br><code>v2.3.4</code></p>
 <p>Caption lectures and videos as they play. Add Simplified Chinese below the original transcript.</p>
 </td>
 </tr><tr><td><a href="https://github.com/Matr111X/Matr1X-Voice-Lab/releases/latest"><strong>Download ↗</strong></a> · <a href="https://github.com/Matr111X/Matr1X-Voice-Lab#readme">Setup</a> · <a href="https://github.com/Matr111X/Matr1X-Voice-Lab/issues">Issues</a></td><td><a href="https://github.com/Matr111X/Matr1X-LiveCaption/releases/latest"><strong>Download ↗</strong></a> · <a href="https://github.com/Matr111X/Matr1X-LiveCaption#readme">Setup</a> · <a href="https://github.com/Matr111X/Matr1X-LiveCaption/issues">Issues</a></td></tr></table>
