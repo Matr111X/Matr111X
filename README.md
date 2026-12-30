@@ -1,23 +1,27 @@
-<img width="100%" src="https://raw.githubusercontent.com/Matr111X/Matr111X/main/signal.svg" alt="Matr1X AI · 把 SwiftUI 的 preview 切到 dark mode。">
+<img src="https://raw.githubusercontent.com/Matr111X/Matr111X/main/studio.svg" width="100%" alt="Matr1X AI — Local AI. Native macOS. Bilingual Dictation &amp; Live Captions. Powered by Apple Silicon.">
 
-### Local speech recognition for Apple Silicon
+### Local speech tools for Apple Silicon
 
 > 我希望语音输入能听懂中英文混说，也能分清停顿和句号。
 
-**[Matr1X Voice Lab](https://github.com/Matr111X/Matr1X-Voice-Lab)**　`中英听写`<br>
-Switch between Mandarin and English mid-sentence without translating either. Add punctuation locally and keep project names consistent with a custom dictionary.
+<table><tr>
+<td width="50%" valign="top">
+<p><strong><a href="https://github.com/Matr111X/Matr1X-Voice-Lab">Voice Lab</a></strong> · 中英听写</p>
+<p>Mix Mandarin and English in one sentence. Keep both languages intact and add punctuation locally.</p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="https://github.com/Matr111X/Matr1X-LiveCaption">LiveCaption</a></strong> · 实时字幕</p>
+<p>Caption lectures and videos as they play. Add Simplified Chinese below the original transcript.</p>
+</td>
+</tr><tr><td><a href="https://github.com/Matr111X/Matr1X-Voice-Lab/releases/latest"><strong>Download ↗</strong></a> · <a href="https://github.com/Matr111X/Matr1X-Voice-Lab#readme">Setup</a> · <a href="https://github.com/Matr111X/Matr1X-Voice-Lab/issues">Issues</a></td><td><a href="https://github.com/Matr111X/Matr1X-LiveCaption/releases/latest"><strong>Download ↗</strong></a> · <a href="https://github.com/Matr111X/Matr1X-LiveCaption#readme">Setup</a> · <a href="https://github.com/Matr111X/Matr1X-LiveCaption/issues">Issues</a></td></tr></table>
 
-[Download for Mac ↗](https://github.com/Matr111X/Matr1X-Voice-Lab/releases/latest)　·　[Setup](https://github.com/Matr111X/Matr1X-Voice-Lab#readme)
+### Under the hood
 
-**[Matr1X LiveCaption](https://github.com/Matr111X/Matr1X-LiveCaption)**　`实时字幕`<br>
-Follow a lecture or video with live captions from system audio. Show the original transcript on its own or add Simplified Chinese underneath.
-
-[Download for Mac ↗](https://github.com/Matr111X/Matr1X-LiveCaption/releases/latest)　·　[Setup](https://github.com/Matr111X/Matr1X-LiveCaption#readme)
-
----
-
-**On your Mac**　Whisper runs locally through MLX. Audio stays on the Mac. Cloud correction and translation are optional.
+```yaml
+platform: Apple Silicon
+speech: Whisper via MLX
+audio: stays on your Mac
+cloud: opt-in text services
+```
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Matr111X/Matr111X/main/swift.svg"><img height="26" width="26" src="https://raw.githubusercontent.com/Matr111X/Matr111X/main/swift-light.svg" alt="swift"></picture>　<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Matr111X/Matr111X/main/python.svg"><img height="26" width="26" src="https://raw.githubusercontent.com/Matr111X/Matr111X/main/python-light.svg" alt="python"></picture>　<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Matr111X/Matr111X/main/apple.svg"><img height="26" width="26" src="https://raw.githubusercontent.com/Matr111X/Matr111X/main/apple-light.svg" alt="apple"></picture>　<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Matr111X/Matr111X/main/huggingface.svg"><img height="26" width="26" src="https://raw.githubusercontent.com/Matr111X/Matr111X/main/huggingface-light.svg" alt="huggingface"></picture></p>
-
-`SwiftUI`  `Python`  `MLX`  `Whisper`
