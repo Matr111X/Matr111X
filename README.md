@@ -4,9 +4,9 @@
 
 ### Hey, it’s Matr1X!
 
-Two native Mac apps for speech: one types what you say, the other captions what you hear.
+Exploring the intersection of local AI, speech recognition, and native macOS experiences. Building tools that understand how people actually speak, across languages and without compromising privacy.
 
-> 我希望语音输入能听懂中英文混说，也能分清停顿和句号。
+> 语言不应该成为表达的限制，隐私也不应该是使用 AI 的代价。从一句中英文混杂的口述，到一段需要实时翻译的对话，Matr1X 希望让每一次表达与理解都更加自然。
 
 ### Featured projects
 
