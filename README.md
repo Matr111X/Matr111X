@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Matr111X/Matr111X/main/studio.svg" width="100%" alt="Matr1X AI — Local AI. Native macOS. Bilingual Dictation &amp; Live Captions. Powered by Apple Silicon.">
+<img src="https://raw.githubusercontent.com/Matr111X/Matr111X/main/studio-avenir.svg" width="100%" alt="Matr1X AI — Local AI. Native macOS. Bilingual Dictation &amp; Live Captions. Powered by Apple Silicon.">
 
 <img align="right" src="https://komarev.com/ghpvc/?username=Matr111X&color=90682d" alt="Profile views">
 
