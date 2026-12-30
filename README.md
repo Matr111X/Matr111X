@@ -12,7 +12,7 @@ Exploring the intersection of local AI, speech recognition, and native macOS exp
 
 <table><tr>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/Matr111X/Matr1X-Voice-Lab"><img src="https://raw.githubusercontent.com/Matr111X/Matr111X/main/folio/Lab.png" alt="Voice Lab logo" width="64"><br>Voice Lab</a></strong> · 中英听写<br><code>v2.1.0</code></p>
+<p><strong><a href="https://github.com/Matr111X/Matr1X-Voice-Lab"><img src="https://raw.githubusercontent.com/Matr111X/Matr111X/main/folio/Lab.png" alt="Voice Lab logo" width="64"><br>Voice Lab</a></strong> · 中英听写<br><code>v2.1.1</code></p>
 <p>Mix Mandarin and English in one sentence. Keep both languages intact and add punctuation locally.</p>
 </td>
 <td width="50%" valign="top">
@@ -34,4 +34,4 @@ cloud: opt-in text services
 
 ### GitHub activity
 
-<img width="100%" src="https://raw.githubusercontent.com/Matr111X/Matr111X/main/folio/activity.svg" alt="37 contributions across 4 active days. Longest streak: 3 days. Through 2026-12-30.">
+<img width="100%" src="https://raw.githubusercontent.com/Matr111X/Matr111X/main/folio/activity.svg?v=43" alt="43 contributions across 4 active days. Longest streak: 3 days. Through 2026-12-30.">
